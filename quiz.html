@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вікторина — Ярослав Мудрий</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="progress" id="progress"></div>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <img class="logo-img" src="img/logo.webp" alt="Ярослав Мудрий" width="52" height="52">
+                <span>Ярослав Мудрий</span>
+            </a>
+            <nav aria-label="Головна навігація">
+                <ul class="nav-list">
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="biography.html">Життя</a></li>
+                    <li><a href="family.html">Родина</a></li>
+                    <li><a href="laws.html">Закони</a></li>
+                    <li><a href="culture.html">Культура</a></li>
+                    <li><a href="quiz.html" class="active">Вікторина</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="wrap">
+            <p class="eyebrow">Перевір себе</p>
+            <h1>Вікторина</h1>
+            <p class="hero-lead">Перевір, як добре запам’яталися основні факти про Ярослава Мудрого, його закони, родину та культуру.</p>
+        </div>
+    </section>
+
+    <main class="page-main">
+        <div class="wrap layout layout-single">
+            
+            <article class="article">
+
+
+        <div class="quiz-rules">
+            <p>У вікторині десять запитань, до кожного три варіанти відповіді. Після вибору одразу видно, чи відповідь вірна, і коротке пояснення. Підказки можна знайти на сторінках «<a href="biography.html">Життя</a>», «<a href="family.html">Родина</a>», «<a href="laws.html">Закони</a>» та «<a href="culture.html">Культура</a>».</p>
+        </div>
+
+        <div id="quiz-app" class="quiz-app">
+            <noscript><p>Для проходження вікторини потрібно ввімкнути JavaScript у браузері.</p></noscript>
+        </div>
+<nav class="pn" aria-label="Перехід між сторінками"><a class="pn-link pn-prev" href="culture.html"><small>Назад</small><span>← Культура</span></a><span></span></nav>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p class="footer-copy">© 2026 Ярослав Мудрий. Усі права захищено.</p>
+        </div>
+    </footer>
+    <button class="to-top" id="to-top" aria-label="Нагору" hidden>↑</button>
+    <script src="js/site.js" defer></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
